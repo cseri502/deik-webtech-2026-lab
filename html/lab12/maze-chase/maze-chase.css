@@ -1,0 +1,100 @@
+body {
+    align-items: center;
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    min-height: 100vh;
+}
+
+div.container {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    gap: 1rem;
+    padding: 1rem;
+    width: fit-content;
+}
+
+div.info {
+    align-items: center;
+    color: white;
+    display: flex;
+    font-size: x-large;
+    justify-content: space-between;
+}
+
+div.info output {
+    color: gold;
+    font-weight: bold;
+}
+
+div.info button {
+    font-size: large;
+    padding: 0.5rem 1rem;
+}
+
+#message {
+    color: gold;
+    font-size: x-large;
+    margin: 0;
+    min-height: 1.5em;
+    text-align: center;
+}
+
+table.maze {
+    border-collapse: collapse;
+}
+
+table.maze td {
+    background-color: black;
+    font-size: 125%;
+    height: 2rem;
+    padding: 0;
+    text-align: center;
+    vertical-align: middle;
+    width: 2rem;
+}
+
+table.maze td.wall {
+    background-color: navy;
+}
+
+/* A morzsa egy CSS-sel rajzolt kis kör (ha nem áll rajta macska). */
+table.maze td.dot:not(.ghost)::before {
+    background-color: wheat;
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: 0.3rem;
+    width: 0.3rem;
+}
+
+table.maze td.power::before {
+    content: "\1F9C0";
+}
+
+table.maze td.player::before {
+    content: "\1F42D";
+}
+
+table.maze td.cat::before {
+    content: "\1F431";
+}
+
+table.maze td.tiger::before {
+    content: "\1F42F";
+}
+
+table.maze td.fox::before {
+    content: "\1F98A";
+}
+
+table.maze td.ghost.scared {
+    background-color: darkslateblue;
+}
+
+table.maze td.ghost.scared::before {
+    content: "\1F640";
+}

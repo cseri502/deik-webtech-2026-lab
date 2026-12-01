@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Chase</title>
+    <link rel="stylesheet" href="maze-chase.css">
+</head>
+<body>
+    <div class="container">
+        <div class="info">
+            <label>Score: <output id="score"></output></label>
+            <label>Lives: <output id="lives"></output></label>
+            <button id="start">New Game</button>
+        </div>
+        <table class="maze">
+            <tbody>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="power"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="power"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="ghost cat"></td>
+                    <td class="ghost tiger"></td>
+                    <td class="ghost fox"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="player"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="power"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="power"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="dot"></td>
+                    <td class="wall"></td>
+                </tr>
+                <tr>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                    <td class="wall"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

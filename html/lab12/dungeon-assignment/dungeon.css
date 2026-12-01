@@ -1,0 +1,95 @@
+div.container {
+    background-color: indigo;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    gap: 1rem;
+    padding: 1rem;
+    width: fit-content;
+}
+
+div.controls {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+div.controls button {
+    flex: 1; /* The buttons share the available free space equally. */
+    font-size: large;
+    padding: 1rem;
+}
+
+div.info {
+    background-color: indigo;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    font-size: x-large;
+    justify-content: space-around;
+}
+
+div.info output {
+    color: gold;
+    font-weight: bold;
+}
+
+table.dungeon {
+    border-collapse: collapse;
+}
+
+table.dungeon td {
+    background-color: lightgray;
+    font-size: 200%;
+    height: 4rem;
+    text-align: center;
+    transition: background-color 0.5s ease;
+    vertical-align: middle;
+    width: 4rem;
+}
+
+table.dungeon td.wall {
+    background-color: dimgray;
+}
+
+table.dungeon td.water {
+    background-color: royalblue;
+}
+
+table.dungeon td.bat::before {
+    content: "\1F987";
+}
+
+table.dungeon td.scorpion::before {
+    content: "\1F982";
+}
+
+table.dungeon td.gem::before {
+    content: "\1F48E";
+}
+
+table.dungeon td.hero::before {
+    content: "\1F9CD";
+}
+
+table.dungeon td:hover {
+    background-color: cornsilk;
+}
+
+/* The following commented-out code demonstrates how to dynamically change the layout based on the viewport's orientation, making the web page responsive. However, note that you do not have to use @media at-rules and media queries in the computer lab test. */
+
+/*
+@media (orientation: landscape) {
+    div.container {
+        flex-direction: row;
+    }
+
+    div.controls {
+        flex-direction: column;
+    }
+
+    div.info {
+        flex-direction: column;
+    }
+}
+*/
