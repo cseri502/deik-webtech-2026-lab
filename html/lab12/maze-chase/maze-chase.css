@@ -35,14 +35,6 @@ div.info button {
     padding: 0.5rem 1rem;
 }
 
-#message {
-    color: gold;
-    font-size: x-large;
-    margin: 0;
-    min-height: 1.5em;
-    text-align: center;
-}
-
 table.maze {
     border-collapse: collapse;
 }
@@ -61,8 +53,7 @@ table.maze td.wall {
     background-color: navy;
 }
 
-/* A morzsa egy CSS-sel rajzolt kis kör (ha nem áll rajta macska). */
-table.maze td.dot:not(.ghost)::before {
+table.maze td.dot::before {
     background-color: wheat;
     border-radius: 50%;
     content: "";
@@ -89,12 +80,4 @@ table.maze td.tiger::before {
 
 table.maze td.fox::before {
     content: "\1F98A";
-}
-
-table.maze td.ghost.scared {
-    background-color: darkslateblue;
-}
-
-table.maze td.ghost.scared::before {
-    content: "\1F640";
 }
